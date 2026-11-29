@@ -4,7 +4,7 @@ ITCS100 хичээлийн 4-р семинарын хоёр хуудастай �
 
 ## ZIP татах
 
-[Сайтын ZIP файл татах](C:\Users\Dell\Seminar4\Seminar4.zip)
+[Сайтын ZIP файл татах](./Seminar4-with-README.zip?raw=true)
 
 GitHub дээр холбоос ажиллахын тулд `Seminar4-with-README.zip` файлыг `README.md`-тэй нэг хавтсанд байрлуулна.
 
@@ -35,4 +35,5 @@ python -m http.server 8000
 ## Зургийн лиценз
 
 `journey.png` нь энэ төслийн бүтээл бөгөөд [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) лицензтэй.
+
 
