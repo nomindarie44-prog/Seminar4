@@ -4,7 +4,7 @@ ITCS100 хичээлийн 4-р семинарын хоёр хуудастай �
 
 ## ZIP татах
 
-[Сайтын ZIP файл татах](./Seminar4-with-README.zip?raw=true)
+[Сайтын ZIP файл татах](./Seminar4.zip?raw=true)
 
 GitHub дээр холбоос ажиллахын тулд `Seminar4-with-README.zip` файлыг `README.md`-тэй нэг хавтсанд байрлуулна.
 
